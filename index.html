@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#15364a">
+    <meta name="description" content="Search company records by name, previous name, or company number.">
+    <title>FileSure — Company search</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icons/filesure.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./icons/filesure-192.png">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to search results</a>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="FileSure home">
+        <img src="./icons/filesure.svg" alt="" width="34" height="34">
+        <span>FileSure</span>
+      </a>
+      <span class="header-note">Company information lookup</span>
+    </header>
+
+    <main id="main" class="page-shell">
+      <section class="search-panel" aria-labelledby="page-title">
+        <p class="eyebrow">COMPANY RECORDS</p>
+        <h1 id="page-title">Find a company</h1>
+        <p class="intro">Search current or previous names, or enter a company number.</p>
+
+        <form id="search-form" role="search">
+          <label class="sr-only" for="search-input">Company name, previous name, or company number</label>
+          <div class="search-control">
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.8" cy="10.8" r="6.8"></circle>
+              <path d="m16 16 5 5"></path>
+            </svg>
+            <input id="search-input" name="q" type="search" autocomplete="off"
+              placeholder="e.g. Manthan Logistics or company number" maxlength="160">
+            <button id="clear-query" class="clear-query" type="button" aria-label="Clear search" hidden>×</button>
+          </div>
+        </form>
+
+        <div class="filter-row">
+          <div id="state-filter" class="filter-slot"></div>
+          <div id="status-filter" class="filter-slot"></div>
+          <button id="clear-filters" class="text-button clear-filters" type="button" hidden>Clear filters</button>
+        </div>
+        <div id="active-filters" class="chips" aria-label="Active filters"></div>
+      </section>
+
+      <section class="results-section" aria-label="Company search results">
+        <div class="results-heading">
+          <h2 id="results-title">Search results</h2>
+          <p id="result-count" class="result-count" aria-live="polite" aria-atomic="true"></p>
+        </div>
+        <div id="feedback" class="feedback" role="status"></div>
+        <div id="results" class="results-list"></div>
+        <button id="show-more" class="show-more" type="button" hidden>Show more companies</button>
+      </section>
+      <p class="data-note">Dataset provided for this lookup. Confirm important details against an authoritative source.</p>
+    </main>
+
+    <footer class="site-footer">
+      <span>FileSure</span>
+      <span id="connection-state">Loading company data…</span>
+    </footer>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

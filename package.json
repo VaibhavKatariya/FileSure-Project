@@ -1,0 +1,14 @@
+{
+  "name": "filesure",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node build-data.mjs && vite",
+    "build": "node build-data.mjs && vite build",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

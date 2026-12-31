@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "FileSure Company Search",
+  "short_name": "FileSure",
+  "description": "Search supplied company records by current or previous name and company number.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f7",
+  "theme_color": "#15364a",
+  "icons": [
+    {
+      "src": "./icons/filesure-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/filesure-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/filesure.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
